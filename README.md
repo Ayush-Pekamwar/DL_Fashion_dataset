@@ -46,7 +46,7 @@ To mitigate these failures, we applied Data Augmentation (Random Horizontal Flip
 ### 1. Setup
 ```bash
 # Clone the repository
-git clone [https://github.com/your-username/CSL7590-Assignment-1.git](https://github.com/your-username/CSL7590-Assignment-1.git)
+git clone [https://github.com/Ayush-Pekamwar/CSL7590-Assignment-1.git](https://github.com/Ayush-Pekamwar/CSL7590-Assignment-1.git)
 cd CSL7590-Assignment-1
 
 # Install Dependencies
