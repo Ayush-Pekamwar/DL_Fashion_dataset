@@ -3,8 +3,8 @@
 This repository contains the implementation and critical analysis of Convolutional Neural Networks (CNNs) as part of the **CSL7590: Deep Learning** course assignment-1. Instead of focusing solely on high accuracy, this project emphasizes identifying model failure modes and understanding decision-making through visualization.
 
 ## 👥 Contributors
-* **Raj Nandan Singh** (B22EE052)
 * **Ayush Pekamwar** (B22EE084)
+* **Raj Nandan Singh** (B22EE052)
 
 ---
 
